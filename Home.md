@@ -22,5 +22,7 @@ Pull Requests:
 If your pull requests have big changes, please create a issue or discuss topic so we can discuss about it here are some rules:
 
 Your pull request must pass the auto test!
-Your pull request must not break anything
+
+Your pull request must not break anything!
+
 Some more
