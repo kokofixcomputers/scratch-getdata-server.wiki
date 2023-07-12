@@ -3,6 +3,7 @@
 # scratch-getdata-server
 
 Note: The wiki has not been completed if there are problems or suggestions create a issue
+---------------------
 
 Scratch getdata is an API for fetching scratch data for more explanation see <a href="https://scratch-get-data.kokoiscool.repl.co/why">here</a>
 
